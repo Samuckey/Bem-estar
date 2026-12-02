@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mensagem para a professora Shirley</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Newsreader:opsz,wght@6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--b1:#eef4fa;--b2:#c8d9ea;--b3:#4a6f96;--b4:#2b4764;--gs:#6b7c90;background:#fff}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px 18px;font:400 1.05rem/1.6 Figtree,system-ui,sans-serif;color:var(--b4);background:#fff}
+main{width:100%;max-width:480px}
+h1{font:600 clamp(1.8rem,6vw,2.4rem)/1.15 Newsreader,Georgia,serif;margin:0 0 .4em}
+p{margin:0 0 1.4em;color:var(--gs)}
+label{display:block;font-weight:600;font-size:.9rem;margin:0 0 .3em}
+.f{margin-bottom:16px}
+input,textarea{font:inherit;width:100%;padding:12px;border:1px solid var(--b2);border-radius:10px;color:var(--b4);background:#fff}
+textarea{resize:vertical;min-height:130px}
+input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--b3);outline-offset:2px}
+.c{text-align:right;font-size:.8rem;color:var(--gs)}
+button{font:600 1rem Figtree,sans-serif;background:var(--b3);color:#fff;border:0;border-radius:99px;padding:13px 24px;cursor:pointer;width:100%}
+button:hover{background:var(--b4)}button:disabled{opacity:.6;cursor:wait}
+.er{color:#a33;min-height:1.4em;font-size:.95rem;margin:0 0 10px}
+.ok{background:var(--b1);border-left:3px solid var(--b3);padding:16px;border-radius:4px}
+.ok button{margin-top:16px}
+</style></head><body>
+<main>
+<h1>Mensagem para a professora Shirley</h1>
+<p>Escreva sua mensagem. Ela aparece no site depois de aprovada.</p>
+<div id="box">
+<div class="f"><label for="cd">Código da turma</label><input id="cd" autocomplete="off"></div>
+<div class="f"><label for="nm">Seu nome</label><input id="nm" maxlength="40" autocomplete="name"></div>
+<div class="f"><label for="tx">Sua mensagem</label><textarea id="tx" maxlength="300"></textarea><div class="c"><span id="n">0</span>/300</div></div>
+<p class="er" id="er" role="alert"></p>
+<button id="go">Enviar mensagem</button>
+</div>
+<div id="done" class="ok" hidden><b>Mensagem enviada.</b><br>Ela aparecerá no site depois de aprovada.<button id="again">Enviar outra</button></div>
+</main>
+<script>
+const SB='https://lvfuwmjimkvfvaaiqmpb.supabase.co',KEY='sb_publishable_3ea8Edkukv4nWcE2wtYxVw_fB4Hd2tS',$=s=>document.querySelector(s);
+$('#tx').oninput=e=>$('#n').textContent=e.target.value.length;
+$('#again').onclick=()=>{$('#done').hidden=true;$('#box').hidden=false;$('#tx').value='';$('#n').textContent=0};
+$('#go').onclick=async()=>{
+ const cd=$('#cd').value.trim(),nm=$('#nm').value.trim(),tx=$('#tx').value.trim(),er=$('#er'),b=$('#go');
+ er.textContent='';
+ if(!cd||!nm||!tx){er.textContent='Preencha o código, o nome e a mensagem.';return}
+ b.disabled=true;b.textContent='Enviando...';
+ try{
+  const r=await fetch(SB+'/rest/v1/rpc/enviar_mensagem',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({codigo:cd,p_nome:nm,p_texto:tx})});
+  if(r.ok){$('#box').hidden=true;$('#done').hidden=false}
+  else{const t=await r.text();er.textContent=/codigo/i.test(t)?'Código da turma incorreto.':[401,403,404].includes(r.status)?'O envio de mensagens foi encerrado.':'Não foi possível enviar. Tente de novo.'}
+ }catch(x){er.textContent='Sem conexão. Tente de novo.'}
+ b.disabled=false;b.textContent='Enviar mensagem';
+};
+</script></body></html>

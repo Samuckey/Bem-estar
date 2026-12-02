@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bem Estar | Apoio escolar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;700;800&family=Figtree:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--g0:#06120e;--g1:#0c241b;--g2:#14402e;--g3:#7fd6a8;--mint:#c4f2dc;--t:#e6f4ec;--m:#9bb8aa;--w:#fff;--b1:#eef4fa;--b2:#c8d9ea;--b3:#4a6f96;--b4:#2b4764;--gs:#7d8da0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:var(--g0)}
+:root.b{background:var(--w)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+[hidden]{display:none!important}
+body{margin:0;font:400 1.05rem/1.6 Figtree,system-ui,sans-serif;color:var(--t);background:var(--g0)}
+.b body{background:var(--w);color:var(--b4)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--g3);outline-offset:3px}
+.b a:focus-visible,.b button:focus-visible,.b input:focus-visible,.b textarea:focus-visible{outline-color:var(--b3)}
+.w{max-width:1100px;margin:0 auto;padding:0 22px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;max-width:1100px;margin:0 auto}
+.top b{font:800 1.1rem Bricolage Grotesque,sans-serif;letter-spacing:-.02em}
+.top nav{display:flex;gap:18px;overflow-x:auto;font-size:.9rem}
+.top a{color:var(--m);text-decoration:none;white-space:nowrap}.top a:hover{color:var(--mint)}
+.hero{position:relative;padding:12vh 0 14vh;overflow:hidden}
+.rings{position:absolute;right:-14vw;top:50%;width:min(80vw,640px);aspect-ratio:1;transform:translateY(-50%);pointer-events:none}
+.rings i{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(127,214,168,.3);animation:br 8s ease-in-out infinite}
+.rings i:nth-child(2){inset:14%;animation-delay:-2.6s;background:radial-gradient(circle,rgba(127,214,168,.14),transparent 70%)}
+.rings i:nth-child(3){inset:30%;animation-delay:-5.2s;border-color:rgba(196,242,220,.5)}
+@keyframes br{50%{transform:scale(1.07)}}
+.hero .w{position:relative}
+h1{font:800 clamp(3.4rem,14vw,9.5rem)/.92 Bricolage Grotesque,sans-serif;letter-spacing:-.045em;margin:0}
+.sub{font:400 clamp(1.3rem,3.5vw,2rem) Bricolage Grotesque,sans-serif;color:var(--g3);margin:.4em 0 1.2em}
+.lead{max-width:34ch;font-size:1.2rem}
+.sec{padding:clamp(64px,10vw,120px) 0}
+h2{font:700 clamp(1.9rem,5vw,3.2rem)/1.05 Bricolage Grotesque,sans-serif;letter-spacing:-.03em;margin:0 0 .6em;max-width:16ch}
+h2.k{font-size:1rem;letter-spacing:0;font-weight:600;margin-bottom:1em}
+.two{display:grid;gap:40px}@media(min-width:800px){.two{grid-template-columns:1fr 1fr;align-items:center}}
+.ls{list-style:none;margin:0;padding:0}.ls li{padding:14px 0 14px 18px;border-left:2px solid var(--g3)}.ls li+li{margin-top:2px}
+.band{background:var(--mint);color:#0a2a1d}
+.band p{font:700 clamp(1.5rem,4vw,2.7rem)/1.2 Bricolage Grotesque,sans-serif;letter-spacing:-.02em;max-width:26ch;margin:0}
+.grid{display:grid;gap:0 48px}@media(min-width:800px){.grid{grid-template-columns:1fr 1fr}}
+.grid p{margin:0;padding:20px 0;border-top:1px solid var(--g2)}
+.cols{display:grid;gap:28px}@media(min-width:800px){.cols{grid-template-columns:repeat(3,1fr)}}
+.col{border-top:3px solid var(--g3);padding-top:16px}.col h3{font:700 1.3rem Bricolage Grotesque,sans-serif;margin:0 0 .4em;color:var(--mint)}.col p{margin:0;color:var(--m)}
+.note2{margin-top:36px;color:var(--m);font-size:.95rem;max-width:60ch}
+.chv{background:var(--g1)}
+.key{display:grid;justify-items:center;padding:20px 0}
+.kr{width:70px;height:70px;border:7px solid var(--g3);border-radius:50%;margin-bottom:-26px}
+.kb{position:relative;width:150px;height:190px;border-radius:44px 44px 60px 60px;background:linear-gradient(160deg,var(--g2),var(--g0));border:2px solid var(--g3);display:grid;place-items:center}
+.kb::before{content:"";position:absolute;top:22px;width:16px;height:16px;border-radius:50%;background:var(--g1);border:2px solid var(--g3)}
+.kb em{font:800 1.6rem Bricolage Grotesque,sans-serif;font-style:normal;color:var(--mint)}
+.tag{display:inline-block;border:1px solid var(--g3);color:var(--mint);border-radius:99px;padding:6px 14px;font-size:.9rem;margin-bottom:18px}
+.team{display:grid;gap:0 48px;list-style:none;padding:0;margin:0}@media(min-width:700px){.team{grid-template-columns:1fr 1fr}}
+.team li{font:700 clamp(1.5rem,3.4vw,2.2rem) Bricolage Grotesque,sans-serif;letter-spacing:-.02em;padding:14px 0;border-bottom:1px solid var(--g2)}
+.end{padding:90px 0 50px}.end .q{font:700 clamp(1.8rem,5vw,3.4rem)/1.1 Bricolage Grotesque,sans-serif;letter-spacing:-.03em;max-width:20ch;margin:0 0 90px}
+.end small{color:var(--m)}
+#gift{color:var(--m);opacity:.65;font-size:.95rem;text-underline-offset:4px;float:right}#gift:hover{opacity:1;color:var(--mint)}
+/* homenagem */
+#scene{height:520vh;position:relative}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center}
+.rm #scene{height:auto}
+.pack{position:relative;width:min(84vw,440px);aspect-ratio:3/2;perspective:1100px;--eo:0;--lo:0}
+.pack>*{position:absolute}
+.eback,.efront,.flap,.seal{opacity:var(--eo)}
+.eback{inset:0;background:var(--b2);border-radius:8px;box-shadow:0 20px 40px -14px rgba(74,111,150,.4);z-index:0}
+.flap{left:0;top:0;width:100%;height:56%;background:#b4cadf;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:50% 0;z-index:4}
+.efront{inset:0;background:linear-gradient(160deg,#e3edf7,#cfe0f0);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);border-radius:8px;z-index:3}
+.seal{left:50%;top:56%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:var(--b3);box-shadow:0 3px 8px rgba(43,71,100,.35);z-index:5}
+.letter{left:50%;top:10%;width:90%;background:#fff;border:1px solid #dbe6f1;border-radius:6px;padding:26px;overflow:hidden;box-shadow:0 10px 26px -10px rgba(74,111,150,.35);z-index:2;opacity:var(--lo);transform:translateX(-50%);color:var(--b4)}
+.li small{display:block;color:var(--gs);font-weight:600;font-size:.85rem;margin-bottom:.4em}
+.li h2{font:600 1.7rem/1.15 Newsreader,Georgia,serif;letter-spacing:0;margin:0 0 .6em;max-width:none}
+.li p{font:400 1.1rem/1.65 Newsreader,Georgia,serif;margin:0 0 .9em}
+.ph{color:var(--gs);font-style:italic;border:1px dashed var(--b2);border-radius:6px;padding:12px;background:var(--b1)}
+.sig{color:var(--b3)}
+.hint{position:absolute;bottom:max(24px,env(safe-area-inset-bottom));font-size:.8rem;color:#c3d0de;letter-spacing:.04em}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.gal div{background:linear-gradient(150deg,var(--b1),var(--b2));border:1px dashed var(--b3);border-radius:10px;min-height:150px;display:grid;place-items:center;text-align:center;color:var(--b3);font-size:.9rem;padding:12px}
+.gal div:first-child,.gal div:last-child{grid-column:span 2}.gal div:first-child{min-height:220px}
+@media(min-width:800px){.gal{grid-template-columns:repeat(6,1fr)}.gal div:nth-child(1),.gal div:nth-child(2){grid-column:span 3;min-height:260px}.gal div:nth-child(n+3){grid-column:span 2;min-height:190px}.gal div:last-child{grid-column:span 6;min-height:150px}}
+.demo{max-width:520px;margin:0 auto}
+.note{background:var(--b1);border-left:3px solid var(--b3);padding:12px 14px;font-size:.95rem;margin-bottom:20px}
+.chat{border:1px solid var(--b2);border-radius:16px;overflow:hidden;background:#f4f8fc}
+.ch{background:var(--b3);color:#fff;padding:14px 18px;font-weight:600}
+.msgs{padding:16px;min-height:200px;display:flex;flex-direction:column;gap:8px}
+.empty{color:var(--gs);text-align:center;margin:auto;font-size:.95rem}
+.bub{background:#fff;border:1px solid var(--b2);border-radius:4px 14px 14px 14px;padding:8px 12px;max-width:85%;align-self:flex-start;overflow-wrap:anywhere}
+.bub b{display:block;color:var(--b3);font-size:.85rem}.bub small{display:block;text-align:right;color:var(--gs);font-size:.75rem}
+.panel{padding:16px;border-top:1px solid var(--b2);background:#fff;display:grid;gap:10px}
+.panel p{margin:0}
+input,textarea{font:inherit;padding:10px 12px;border:1px solid var(--b2);border-radius:8px;width:100%;color:var(--b4)}
+.b1{font:600 1rem Figtree,sans-serif;background:var(--b3);color:#fff;border:0;border-radius:99px;padding:12px 20px;cursor:pointer}.b1:hover{background:var(--b4)}
+.er{color:#a33;font-size:.9rem;min-height:1em}
+.fin{text-align:center;padding:60px 22px 90px;color:var(--gs)}.fin p{margin:.2em 0}.fin a{color:var(--b3)}
+#ov{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;transition:opacity .6s;z-index:99}#ov.on{opacity:1;pointer-events:auto}
+@media(prefers-reduced-motion:reduce){.rings i{animation:none}html{scroll-behavior:auto}#ov{transition:none}}
+</style></head><body>
+<div id="home">
+<header class="top"><b>Bem Estar</b><nav><a href="#problema">Problema</a><a href="#proposito">Propósito</a><a href="#objetivos">Objetivos</a><a href="#chaveiro">Chaveiro S.O.S</a><a href="#equipe">Equipe</a></nav></header>
+<main>
+<section class="hero"><div class="rings" aria-hidden="true"><i></i><i></i><i></i></div><div class="w">
+<h1>Bem Estar</h1><p class="sub">Apoio escolar</p>
+<p class="lead">Apoio psicológico e emocional para alunos e professores das escolas públicas.</p></div></section>
+
+<section class="sec w" id="problema"><div class="two"><div><h2>Falta apoio psicológico acessível nas escolas públicas</h2></div>
+<ul class="ls"><li>Ansiedade</li><li>Depressão</li><li>Estresse</li><li>Bullying</li><li>Situações de abuso</li><li>Dificuldade de encontrar ajuda de forma fácil e segura</li></ul></div></section>
+
+<section class="sec band" id="proposito"><div class="w"><h2 class="k">Propósito</h2>
+<p>Criar uma plataforma digital que ofereça apoio psicológico e emocional para alunos e professores das escolas públicas.</p></div></section>
+
+<section class="sec w" id="objetivos"><h2>Objetivos</h2><div class="grid">
+<p>Reduzir casos de ansiedade e depressão nas escolas.</p><p>Facilitar o acesso ao atendimento psicológico.</p>
+<p>Conectar alunos e professores com profissionais da saúde mental.</p><p>Criar um ambiente seguro para denúncias.</p>
+<p>Preservar a privacidade dos usuários.</p><p>Desenvolver um sistema de emergência através de chaveiros de segurança.</p></div></section>
+
+<section class="sec w" style="padding-top:0"><h2>Soluções idealizadas</h2><div class="cols">
+<div class="col"><h3>Atendimento acessível</h3><p>Aproximar alunos e professores de profissionais da saúde mental, de forma simples.</p></div>
+<div class="col"><h3>Ambiente seguro</h3><p>Um espaço para denúncias, com a privacidade dos usuários preservada.</p></div>
+<div class="col"><h3>Chaveiro S.O.S</h3><p>Um sistema de emergência pensado para situações de perigo.</p></div></div>
+<p class="note2">Este site apresenta a ideia do projeto. Ele não é a plataforma real e não oferece atendimento.</p></section>
+
+<section class="sec chv" id="chaveiro"><div class="w two"><div class="key" aria-hidden="true"><span class="kr"></span><span class="kb"><em>S.O.S</em></span></div>
+<div><span class="tag">Proposta conceitual, ainda não desenvolvida nem testada</span><h2>Chaveiro S.O.S</h2>
+<p>Em uma situação de perigo, o dispositivo poderia enviar a localização do estudante para um sistema de emergência.</p>
+<ul class="ls"><li>Materiais sustentáveis: plástico reciclado, bioplástico e silicone ecológico</li><li>Possível botão de emergência</li><li>GPS</li><li>Localização em tempo real</li></ul></div></div></section>
+
+<section class="sec w" id="equipe"><h2>Equipe</h2><ul class="team"><li>Ana Clara</li><li>Leticia Silva</li><li>Lucas dos Santos</li><li>Maria Elisa</li><li>Pedro dos Santos</li><li>Vitoria Rafaela</li></ul></section>
+
+<section class="end w"><p class="q">“Transformamos presença digital em resultados reais.”</p>
+<small>Bem Estar, Apoio escolar</small><a href="#homenagem" id="gift">Mais uma coisa</a></section>
+</main></div>
+
+<main id="tribute" hidden>
+<div id="scene"><div id="stage">
+<div class="pack" id="pack" aria-hidden="true"><div class="eback"></div><div class="flap" id="flap"></div>
+<div class="letter" id="letter"><div class="li" id="li"><small>Para a professora Shirley Couto</small><h2>Convite para madrinha de formatura</h2>
+<p class="ph">Espaço reservado para o texto do convite. O texto definitivo da turma será inserido aqui.</p>
+<p class="sig">Assinado pela turma do 3º ano de Desenvolvimento de Sistemas, 2025–2026.</p></div></div>
+<div class="efront"></div><div class="seal" id="seal"></div></div>
+<span class="hint" id="hint">Role para baixo</span></div></div>
+
+<section class="sec w" id="fotos"><h2>Momentos do ano</h2><div class="gal">
+<div>Foto da turma<br>Espaço reservado</div><div>Foto com a professora<br>Espaço reservado</div><div>Foto da turma<br>Espaço reservado</div><div>Foto da turma<br>Espaço reservado</div><div>Foto com a professora<br>Espaço reservado</div><div>Foto da turma<br>Espaço reservado</div></div></section>
+
+<section class="sec w" id="msg" style="padding-top:0"><h2>Mensagens da turma</h2><div class="demo"><div class="chat"><div class="ch">Mensagens para a professora Shirley</div><div class="msgs" id="msgs"><p class="empty" id="empty">Carregando mensagens...</p></div></div></div></section>
+
+<footer class="fin"><p>3º ano de Desenvolvimento de Sistemas</p><p>Turma 2025–2026</p><p style="margin-top:28px"><a href="#inicio">Voltar ao Bem Estar</a></p></footer>
+</main>
+<div id="ov"></div>
+
+<script>
+const $=s=>document.querySelector(s),D=document.documentElement,home=$('#home'),trb=$('#tribute'),ov=$('#ov'),
+sc=$('#scene'),stg=$('#stage'),pk=$('#pack'),fl=$('#flap'),sl=$('#seal'),L=$('#letter'),li=$('#li'),hint=$('#hint'),
+rm=matchMedia('(prefers-reduced-motion:reduce)').matches,
+cl=(x,a,b)=>Math.min(1,Math.max(0,(x-a)/(b-a))),ease=t=>t*t*(3-2*t);
+let cur=false,q=0;
+if(rm)D.classList.add('rm');
+function tick(){if(!q){q=1;requestAnimationFrame(()=>{q=0;draw()})}}
+function draw(){
+ if(!cur)return;
+ const W=pk.offsetWidth,h=pk.offsetHeight,H0=h*.8,vh=stg.clientHeight,WF=Math.min(innerWidth*.94,520);
+ li.style.width=(WF-52)+'px';
+ const R=Math.max(300,Math.min(li.offsetHeight+54,vh*.88));
+ let p=1;
+ if(!rm){const r=sc.getBoundingClientRect();p=cl(-r.top,0,sc.offsetHeight-innerHeight)}
+ const a=ease(cl(p,.06,.3)),b=ease(cl(p,.32,.5)),c=ease(cl(p,.5,.68)),d=ease(cl(p,.68,.88));
+ pk.style.setProperty('--eo',a*(1-d));pk.style.setProperty('--lo',a);
+ pk.style.transform='scale('+(.94+.06*a)+')';
+ fl.style.transform='rotateX('+(-180*b)+'deg)';fl.style.zIndex=b>.5?1:4;
+ sl.style.opacity=a*(1-d)*(1-b);
+ const tyF=(h/2-R/2)-.1*h;
+ L.style.width=(.9*W+(WF-.9*W)*d)+'px';
+ L.style.height=(H0+(R-H0)*d)+'px';
+ L.style.transform='translateX(-50%) translateY('+((-.75*H0*c)*(1-d)+tyF*d)+'px)';
+ L.style.zIndex=c>.95?5:2;
+ li.style.opacity=cl(d,.3,1);
+ hint.style.opacity=1-cl(p,0,.05);
+}
+function render(){
+ const t=location.hash==='#homenagem';
+ if(t===cur&&home.hidden!==t)return;
+ cur=t;home.hidden=t;trb.hidden=!t;D.classList.toggle('b',t);
+ document.title=t?'Para a professora Shirley Couto':'Bem Estar | Apoio escolar';
+ scrollTo(0,0);tick();
+}
+function go(h){ov.classList.add('on');setTimeout(()=>{location.hash=h;ov.classList.remove('on')},rm?0:650)}
+document.addEventListener('click',e=>{const a=e.target.closest('#gift,.fin a');if(a){e.preventDefault();go(a.getAttribute('href'))}});
+addEventListener('hashchange',render);addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);
+if(document.fonts)document.fonts.ready.then(tick);
+render();
+/* mensagens aprovadas (somente leitura) */
+const SB='https://lvfuwmjimkvfvaaiqmpb.supabase.co',KEY='sb_publishable_3ea8Edkukv4nWcE2wtYxVw_fB4Hd2tS';
+(async()=>{
+ const box=$('#msgs'),e=$('#empty');
+ try{
+  const r=await fetch(SB+'/rest/v1/mensagens?select=nome,texto,criada_em&order=criada_em.asc',{headers:{apikey:KEY}});
+  if(!r.ok)throw 0;
+  const d=await r.json();
+  if(!d.length){e.textContent='As mensagens da turma aparecerão aqui.';return}
+  e.remove();
+  d.forEach(m=>{
+   const b=document.createElement('div');b.className='bub';
+   const n=document.createElement('b');n.textContent=m.nome;
+   const p=document.createElement('span');p.textContent=m.texto;
+   const t=document.createElement('small');t.textContent=new Date(m.criada_em).toLocaleDateString('pt-BR');
+   b.append(n,p,t);box.append(b);
+  });
+ }catch(x){e.textContent='Não foi possível carregar as mensagens agora.'}
+})();
+</script></body></html>
